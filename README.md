@@ -1,6 +1,3 @@
-# sql--dataWarehouse_project
-Building a modern data warehouse with MySQL, including ETL processes, data modeling, and analytics.
-
 
 # Data Warehouse Project – Medallion Architecture
 
