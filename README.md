@@ -1,5 +1,5 @@
 # sql--dataWarehouse_project
-Building a modern data warehouse with SQL Server, including ETL processes, data modeling, and analytics.
+Building a modern data warehouse with MySQL, including ETL processes, data modeling, and analytics.
 
 
 # Data Warehouse Project – Medallion Architecture
@@ -39,31 +39,7 @@ The project follows three main layers:
 - MySQL Workbench
 - Git and GitHub
 
-## Project Structure
 
-Data-Warehouse-Project/
-│
-├── datasets/
-│   └── Source CRM and ERP datasets
-│
-├── docs/
-│   └── gold_layer_data_catalog.md
-│
-├── scripts/
-│   ├── bronze/
-│   │   └── Bronze layer SQL scripts
-│   │
-│   ├── silver/
-│   │   └── Silver layer SQL scripts
-│   │
-│   └── gold/
-│       ├── ddl_gold.sql
-│       └── quality_checks_gold.sql
-│
-├── tests/
-│   └── Data quality testing scripts
-│
-└── README.md
 
 ## Data Quality Checks
 
