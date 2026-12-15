@@ -49,6 +49,8 @@ These checks include:
 - Checking missing dimension records.
 - Validating sales amounts and quantities.
 
+  Architecture diagrams, data catalogs, and screenshots live in the [`docs/`](docs/) directory.
+
 ## What I Learned
 
 Through this project, I gained practical experience in:
